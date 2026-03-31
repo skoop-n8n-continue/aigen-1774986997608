@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello World App</title>
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <style>
+        body {
+            background-color: #10181f;
+            color: #ffffff;
+            font-family: sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        h1 {
+            color: #00b7af;
+            font-size: 4rem;
+            margin-bottom: 2rem;
+        }
+        img {
+            max-width: 80%;
+            max-height: 50vh;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+</head>
+<body>
+    <h1>Hello World!</h1>
+    <!-- Image will be injected here -->
+    <img id="generated-image" src="" alt="Generated Graphic" style="display: none;">
+
+    <script>
+        // We will update the src once the image is generated
+        const imgElement = document.getElementById('generated-image');
+        imgElement.src = 'https://skoop-dev-code-agent.s3.us-east-1.amazonaws.com/n8n-continue%2Faigen-1774986997608%2Fassets%2Fhello_world-1774987315149.png?v=a1b2c3';
+        imgElement.style.display = 'block';
+    </script>
+</body>
+</html>
